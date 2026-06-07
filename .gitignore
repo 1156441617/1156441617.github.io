@@ -1,0 +1,6 @@
+.trae/
+node_modules/
+*.docx
+~$*.docx
+deploy.bat
+README-部署.md
